@@ -270,7 +270,7 @@ button, a { touch-action: manipulation; }
   display: block;
   border-radius: 50%;
   border: 1px solid var(--line);
-  background: #fff;
+  background: transparent;
 }
 
 [data-lang="en"] .brand {
